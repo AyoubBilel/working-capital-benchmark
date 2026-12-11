@@ -1,0 +1,496 @@
+company,fiscal_year,field,value_meur,xbrl_concept,annual_report,source_url
+SEB,2020,revenue,6940.0,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,operating_costs,-6334.6,SEB:CurrentOperatingExpenseExcludingEmployeeProfitSharing,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,operating_income,503.3,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,net_income,348.7,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,operating_cash_flow,962.5,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,inventories,1211.5,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,trade_receivables,965.4,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2020,trade_payables,1260.3,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,revenue,8058.8,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,operating_costs,-7245.5,SEB:CurrentOperatingExpenseExcludingEmployeeProfitSharing,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,operating_income,714.8,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,net_income,507.6,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,operating_cash_flow,573.4,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,inventories,1839.6,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,trade_receivables,934.6,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2021,trade_payables,1614.7,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/969500WP61NBK098AC47/2021-12-31/ESEF/FR/0/969500WP61NBK098AC47-2021-12-31-fr.json
+SEB,2022,revenue,7959.7,ifrs-full:RevenueFromContractsWithCustomers,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,operating_costs,7339.4,SEB:CurrentOperatingExpenseExcludingEmployeeProfitSharing,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,operating_income,547.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,net_income,368.3,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,operating_cash_flow,276.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,inventories,1682.1,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,trade_receivables,891.5,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2022,trade_payables,1027.1,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/969500WP61NBK098AC47/2022-12-31/ESEF/FR/0/969500WP61NBK098AC47-2022-12-31-fr.json
+SEB,2023,revenue,8006.0,ifrs-full:RevenueFromContractsWithCustomers,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,operating_costs,7280.4,SEB:CurrentOperatingExpenseExcludingEmployeeProfitSharing,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,operating_income,667.5,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,net_income,439.4,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,operating_cash_flow,1021.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,inventories,1474.8,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,trade_receivables,1018.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2023,trade_payables,1160.6,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/969500WP61NBK098AC47/2023-12-31/ESEF/FR/0/969500WP61NBK098AC47-2023-12-31-fr.json
+SEB,2024,revenue,8266.0,ifrs-full:RevenueFromContractsWithCustomers,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,operating_costs,7464.3,SEB:CurrentOperatingExpenseExcludingEmployeeProfitSharing,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,operating_income,540.0,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,net_income,282.7,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,operating_cash_flow,532.5,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,inventories,1645.6,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,trade_receivables,1141.9,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2024,trade_payables,1211.1,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2024,https://filings.xbrl.org/969500WP61NBK098AC47/2024-12-31/ESEF/FR/0/969500WP61NBK098AC47-2024-12-31-0-FR.json
+SEB,2025,revenue,8169.4,ifrs-full:RevenueFromContractsWithCustomers,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,operating_costs,7568.5,SEB:CurrentOperatingExpenseExcludingEmployeeProfitSharing,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,operating_income,502.1,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,net_income,282.7,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,operating_cash_flow,204.4,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,inventories,1632.1,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,trade_receivables,1168.5,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+SEB,2025,trade_payables,1124.3,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/969500WP61NBK098AC47/2025-12-31/ESEF/FR/0/969500WP61NBK098AC47-2025-12-31-1-FR.json
+Legrand,2020,revenue,6099.5,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2020,cost_of_sales,2915.7,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2020,operating_income,1065.4,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2020,net_income,682.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2020,operating_cash_flow,1161.9,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2020,trade_receivables,644.5,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2020,trade_payables,612.9,ifrs-full:TradeAndOtherPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,revenue,6994.2,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,cost_of_sales,3439.2,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,operating_income,1344.1,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,net_income,905.1,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,operating_cash_flow,1112.7,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,inventories,1252.7,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2021,trade_receivables,728.5,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2021,trade_payables,810.5,ifrs-full:TradeAndOtherPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2021-12-31/ESEF/FR/1/legrand-2021-12-31.json
+Legrand,2022,revenue,8339.4,ifrs-full:Revenue,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,cost_of_sales,4192.7,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,operating_income,1446.5,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,net_income,999.5,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,operating_cash_flow,1236.2,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,inventories,1357.4,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,trade_receivables,958.1,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2022,trade_payables,852.5,ifrs-full:TradeAndOtherPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2022-12-31/ESEF/FR/0/969500XXRPGD7HCAFA90-2022-09-09-fr.json
+Legrand,2023,revenue,8416.9,ifrs-full:Revenue,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,cost_of_sales,4018.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,operating_income,1591.6,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,net_income,1148.5,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,operating_cash_flow,1836.4,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,inventories,1222.3,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,trade_receivables,969.9,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2023,trade_payables,936.5,ifrs-full:TradeAndOtherPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2023-12-31/ESEF/FR/0/legrandgroup-2023-12-31-fr.json
+Legrand,2024,revenue,8648.9,ifrs-full:Revenue,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,cost_of_sales,4182.8,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,operating_income,1642.7,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,net_income,1168.9,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,operating_cash_flow,1523.3,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,inventories,1320.9,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,trade_receivables,1051.0,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2024,trade_payables,963.6,ifrs-full:TradeAndOtherPayablesToTradeSuppliers,FY2024,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json
+Legrand,2025,revenue,9480.6,ifrs-full:Revenue,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,cost_of_sales,4662.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,operating_income,1808.5,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,net_income,1252.3,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,operating_cash_flow,1576.8,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,inventories,1466.7,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,trade_receivables,1226.9,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Legrand,2025,trade_payables,1064.0,ifrs-full:TradeAndOtherPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json
+Stellantis,2020,revenue,47656.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,cost_of_sales,38250.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,operating_income,3010.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,net_income,2023.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,operating_cash_flow,6241.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,inventories,5366.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,trade_receivables,4923.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2020,trade_payables,15955.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,revenue,149419.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,cost_of_sales,119943.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,operating_income,15126.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,net_income,14208.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,operating_cash_flow,18646.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,inventories,11361.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,trade_receivables,2998.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2021,trade_payables,28181.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2021-12-31/ESEF/NL/0/stellantis-2021-12-31-en.json
+Stellantis,2022,revenue,179592.0,ifrs-full:Revenue,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,cost_of_sales,144327.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,operating_income,20012.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,net_income,16779.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,operating_cash_flow,19959.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,inventories,17360.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,trade_receivables,4928.0,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2022,trade_payables,31726.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2022-12-31/ESEF/NL/0/stellantis-2022-12-31-en.json
+Stellantis,2023,revenue,189544.0,ifrs-full:Revenue,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,cost_of_sales,151400.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,operating_income,22376.0,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,net_income,18625.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,operating_cash_flow,22485.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,inventories,21414.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,trade_receivables,6426.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2023,trade_payables,33008.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2023-12-31/ESEF/NL/0/stellantis-2023-12-31-en.json
+Stellantis,2024,revenue,156878.0,ifrs-full:Revenue,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,cost_of_sales,136360.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,operating_income,3687.0,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,net_income,5520.0,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,operating_cash_flow,4008.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,inventories,20861.0,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,trade_receivables,5506.0,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2024,trade_payables,29684.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2024,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2024-12-31/ESEF/NL/0/stellantis-2024-12-31-en.json
+Stellantis,2025,revenue,153508.0,ifrs-full:Revenue,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,cost_of_sales,155627.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,operating_income,-26254.0,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,net_income,-22332.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,operating_cash_flow,-4650.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,inventories,22153.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,trade_receivables,5662.0,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+Stellantis,2025,trade_payables,29999.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json
+L'Oreal,2020,revenue,27992.1,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,cost_of_sales,7532.3,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,gross_profit,20459.8,ifrs-full:GrossProfit,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,operating_income,4500.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,net_income,3567.6,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,operating_cash_flow,6453.3,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,inventories,2675.8,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,trade_receivables,3511.3,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2020,trade_payables,4764.5,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,revenue,32287.6,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,cost_of_sales,8433.3,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,gross_profit,23854.3,ifrs-full:GrossProfit,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,operating_income,5728.3,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,net_income,4602.2,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,operating_cash_flow,6728.4,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,inventories,3166.9,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,trade_receivables,4021.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2021,trade_payables,6068.1,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2021-12-31/ESEF/FR/0/loreal-2021-12-31AR.json
+L'Oreal,2022,revenue,38260.6,ifrs-full:Revenue,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,cost_of_sales,10577.4,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,gross_profit,27683.3,ifrs-full:GrossProfit,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,operating_income,7215.4,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,net_income,5712.6,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,operating_cash_flow,6278.3,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,inventories,4079.4,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,trade_receivables,4755.5,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2022,trade_payables,6345.6,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2022-12-31/ESEF/FR/0/loreal-2022-12-31-fr.json
+L'Oreal,2023,revenue,41182.5,ifrs-full:Revenue,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,cost_of_sales,10767.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,gross_profit,30415.5,ifrs-full:GrossProfit,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,operating_income,7693.4,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,net_income,6190.5,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,operating_cash_flow,7604.6,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,inventories,4482.4,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,trade_receivables,5092.7,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2023,trade_payables,6347.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2023-12-31/ESEF/FR/0/loreal-2023-12-31AR.json
+L'Oreal,2024,revenue,43486.8,ifrs-full:Revenue,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,cost_of_sales,11227.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,gross_profit,32259.8,ifrs-full:GrossProfit,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,operating_income,8249.8,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,net_income,6416.5,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,operating_cash_flow,8286.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,inventories,4630.1,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,trade_receivables,5601.8,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2024,trade_payables,6468.5,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2024,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2024-12-31/ESEF/FR/0/loreal-2024-12-31-fr.json
+L'Oreal,2025,revenue,44052.0,ifrs-full:Revenue,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,cost_of_sales,11313.4,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,gross_profit,32738.6,ifrs-full:GrossProfit,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,operating_income,8386.5,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,net_income,6133.7,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,operating_cash_flow,8656.9,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,inventories,4543.3,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,trade_receivables,5500.3,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+L'Oreal,2025,trade_payables,6727.7,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json
+Schneider Electric,2019,revenue,27158.0,ifrs-full:Revenue,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,cost_of_sales,16423.0,ifrs-full:CostOfSales,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,gross_profit,10735.0,ifrs-full:GrossProfit,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,operating_income,3399.0,ifrs-full:ProfitLossFromOperatingActivities,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,net_income,2523.0,ifrs-full:ProfitLoss,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,operating_cash_flow,4282.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,trade_receivables,5953.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2019,trade_payables,4215.0,ifrs-full:TradeAndOtherCurrentPayables,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,revenue,25159.0,ifrs-full:Revenue,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,cost_of_sales,15003.0,ifrs-full:CostOfSales,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,gross_profit,10156.0,ifrs-full:GrossProfit,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,operating_income,3088.0,ifrs-full:ProfitLossFromOperatingActivities,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,net_income,2238.0,ifrs-full:ProfitLoss,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,operating_cash_flow,4435.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,inventories,2883.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2020,trade_receivables,5626.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2020,trade_payables,4664.0,ifrs-full:TradeAndOtherCurrentPayables,FY2020,https://filings.xbrl.org/969500A1YF1XUYYXS284/2020-12-31/ESEF/FR/0/schneiderelectric-2020-12-31AR.json
+Schneider Electric,2021,revenue,28905.0,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,cost_of_sales,17062.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,gross_profit,11843.0,ifrs-full:GrossProfit,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,operating_income,4331.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,net_income,3273.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,operating_cash_flow,3616.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,inventories,3971.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,trade_receivables,6829.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2021,trade_payables,5715.0,ifrs-full:TradeAndOtherCurrentPayables,FY2021,https://filings.xbrl.org/969500A1YF1XUYYXS284/2021-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2021-12-31-fr.json
+Schneider Electric,2022,revenue,34176.0,ifrs-full:RevenueFromContractsWithCustomers,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,cost_of_sales,20300.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,gross_profit,13876.0,ifrs-full:GrossProfit,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,operating_income,4933.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,net_income,3536.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,operating_cash_flow,4354.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,inventories,4346.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,trade_receivables,7514.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2022,trade_payables,6254.0,ifrs-full:TradeAndOtherCurrentPayables,FY2022,https://filings.xbrl.org/969500A1YF1XUYYXS284/2022-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2022-12-31-fr.json
+Schneider Electric,2023,revenue,35902.0,ifrs-full:RevenueFromContractsWithCustomers,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,cost_of_sales,20890.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,gross_profit,15012.0,ifrs-full:GrossProfit,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,operating_income,5933.0,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,net_income,4169.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,operating_cash_flow,5907.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,inventories,4519.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,trade_receivables,8388.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2023,trade_payables,7596.0,ifrs-full:TradeAndOtherCurrentPayables,FY2023,https://filings.xbrl.org/969500A1YF1XUYYXS284/2023-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2023-12-31-fr.json
+Schneider Electric,2024,revenue,38153.0,ifrs-full:RevenueFromContractsWithCustomers,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,cost_of_sales,21885.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,gross_profit,16268.0,ifrs-full:GrossProfit,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,operating_income,6449.0,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,net_income,4439.0,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,operating_cash_flow,5580.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,inventories,5411.0,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,trade_receivables,9364.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2024,trade_payables,8893.0,ifrs-full:TradeAndOtherCurrentPayables,FY2024,https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json
+Schneider Electric,2025,revenue,40152.0,ifrs-full:RevenueFromContractsWithCustomers,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,cost_of_sales,23257.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,gross_profit,16895.0,ifrs-full:GrossProfit,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,operating_income,6699.0,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,net_income,4351.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,operating_cash_flow,6131.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,inventories,5368.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,trade_receivables,9836.0,ifrs-full:TradeAndOtherCurrentReceivables,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Schneider Electric,2025,trade_payables,9327.0,ifrs-full:TradeAndOtherCurrentPayables,FY2025,https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json
+Michelin,2020,revenue,20469.0,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,cost_of_sales,14754.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,gross_profit,5715.0,ifrs-full:GrossProfit,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,operating_income,1403.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,net_income,625.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,operating_cash_flow,3366.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,inventories,3959.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,trade_receivables,3018.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2020,trade_payables,2728.0,COM:TradeAndOtherCurrentPayablesToTradeSuppliersNotUnderReverseFactoringAgreements + COM:TradeAndOtherCurrentPayablesToTradeSuppliersUnderReverseFactoringAgreements,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,revenue,23795.0,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,cost_of_sales,16810.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,gross_profit,6985.0,ifrs-full:GrossProfit,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,operating_income,2777.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,net_income,1845.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,operating_cash_flow,2906.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,inventories,5272.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,trade_receivables,3576.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2021,trade_payables,3787.0,COM:TradeAndOtherCurrentPayablesToTradeSuppliersNotUnderReverseFactoringAgreements + COM:TradeAndOtherCurrentPayablesToTradeSuppliersUnderReverseFactoringAgreements,FY2021,https://filings.xbrl.org/549300SOSI58J6VIW052/2021-12-31/ESEF/FR/1/549300SOSI58J6VIW052-2021-12-31-fr.json
+Michelin,2022,revenue,28590.0,ifrs-full:RevenueFromContractsWithCustomers,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,cost_of_sales,21052.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,gross_profit,7538.0,ifrs-full:GrossProfit,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,operating_income,3021.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,net_income,2009.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,operating_cash_flow,1931.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,inventories,6318.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,trade_receivables,4205.0,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2022,trade_payables,4011.0,COM:TradeAndOtherCurrentPayablesToTradeSuppliersNotUnderReverseFactoringAgreements + COM:TradeAndOtherCurrentPayablesToTradeSuppliersUnderReverseFactoringAgreements,FY2022,https://filings.xbrl.org/549300SOSI58J6VIW052/2022-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2022-12-31AR.json
+Michelin,2023,revenue,28343.0,ifrs-full:RevenueFromContractsWithCustomers,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,cost_of_sales,20395.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,gross_profit,7948.0,ifrs-full:GrossProfit,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,operating_income,2652.0,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,net_income,1983.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,operating_cash_flow,5287.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,inventories,5447.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,trade_receivables,3850.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2023,trade_payables,3605.0,CGEM:TradeAndOtherCurrentPayablesToTradeSuppliersNotUnderReverseFactoringAgreements + CGEM:TradeAndOtherCurrentPayablesToTradeSuppliersUnderReverseFactoringAgreements,FY2023,https://filings.xbrl.org/549300SOSI58J6VIW052/2023-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2023-12-31AR.json
+Michelin,2024,revenue,27193.0,ifrs-full:RevenueFromContractsWithCustomers,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,cost_of_sales,19445.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,gross_profit,7748.0,ifrs-full:GrossProfit,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,operating_income,2631.0,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,net_income,1890.0,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,operating_cash_flow,4336.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,inventories,5699.0,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,trade_receivables,3595.0,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2024,trade_payables,3086.0,CGEM:TradeAndOtherCurrentPayablesToTradeSuppliersNotUnderReverseFactoringAgreements,FY2024,https://filings.xbrl.org/549300SOSI58J6VIW052/2024-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2024-12-31-0-fr.json
+Michelin,2025,revenue,25992.0,ifrs-full:RevenueFromContractsWithCustomers,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,cost_of_sales,18973.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,gross_profit,7019.0,ifrs-full:GrossProfit,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,operating_income,2366.0,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,net_income,1664.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,operating_cash_flow,3819.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,inventories,5093.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,trade_receivables,3459.0,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Michelin,2025,trade_payables,2811.0,CGEM:TradeAndOtherCurrentPayablesToTradeSuppliersNotUnderReverseFactoringAgreements,FY2025,https://filings.xbrl.org/549300SOSI58J6VIW052/2025-12-31/ESEF/FR/0/549300SOSI58J6VIW052-2025-12-31-1-fr.json
+Saint-Gobain,2020,revenue,38128.0,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,cost_of_sales,28635.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,operating_income,1432.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,net_income,489.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,operating_cash_flow,4711.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,inventories,5362.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,trade_receivables,4597.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2020,trade_payables,5897.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,revenue,44160.0,ifrs-full:RevenueFromContractsWithCustomers,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,cost_of_sales,32440.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,operating_income,3936.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,net_income,2614.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,operating_cash_flow,4439.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,inventories,6598.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,trade_receivables,5104.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2021,trade_payables,6903.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2021-12-31/ESEF/FR/0/NFONVGN05Z0FMN5PEC35-2021-12-31AR.json
+Saint-Gobain,2022,revenue,51197.0,ifrs-full:RevenueFromContractsWithCustomers,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,cost_of_sales,38006.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,operating_income,4582.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,net_income,3101.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,operating_cash_flow,5711.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,inventories,7219.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,trade_receivables,5178.0,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2022,trade_payables,7266.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2022-12-31/ESEF/FR/0/com-2022-12-31-fr.json
+Saint-Gobain,2023,revenue,47944.0,ifrs-full:RevenueFromContractsWithCustomers,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,cost_of_sales,35109.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,operating_income,4231.0,com:ResultatOperationnelIncluantLaQuotePartDuResultatDesSocietesMisesEnEquivalenceOperationnelles,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,net_income,2756.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,operating_cash_flow,6035.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,inventories,6813.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,trade_receivables,5096.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2023,trade_payables,6806.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json
+Saint-Gobain,2024,revenue,46571.0,ifrs-full:RevenueFromContractsWithCustomers,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,cost_of_sales,33688.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,operating_income,4377.0,com:ResultatOperationnelIncluantLaQuotePartDuResultatDesSocietesMisesEnEquivalenceOperationnelles,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,net_income,2934.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,operating_cash_flow,5569.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,inventories,7031.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,trade_receivables,4948.0,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2024,trade_payables,6773.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,revenue,46483.0,ifrs-full:RevenueFromContractsWithCustomers,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,cost_of_sales,33544.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,operating_income,4551.0,com:ResultatOperationnelIncluantLaQuotePartDuResultatDesSocietesMisesEnEquivalenceOperationnelles,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,net_income,2975.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,operating_cash_flow,5638.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,inventories,6895.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,trade_receivables,4737.0,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Saint-Gobain,2025,trade_payables,6809.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json
+Valeo,2020,revenue,16436.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,cost_of_sales,14281.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,operating_income,-857.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,net_income,-1070.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,operating_cash_flow,1840.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,inventories,1582.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,trade_receivables,2674.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2020,trade_payables,4697.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,revenue,17262.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,cost_of_sales,14222.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,operating_income,406.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,net_income,245.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,operating_cash_flow,1627.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,inventories,1990.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,trade_receivables,2377.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2021,trade_payables,4633.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/5493006IH2N2WMIBB742/2021-12-31/ESEF/FR/1/valeo-2021-12-31-fr.json
+Valeo,2022,revenue,20037.0,ifrs-full:Revenue,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,cost_of_sales,16590.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,operating_income,644.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,net_income,295.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,operating_cash_flow,1908.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,inventories,2383.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,trade_receivables,2759.0,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2022,trade_payables,5586.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/5493006IH2N2WMIBB742/2022-12-31/ESEF/FR/0/valeo-2022-12-31-fr.json
+Valeo,2023,revenue,22044.0,ifrs-full:Revenue,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,cost_of_sales,18093.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,operating_income,744.0,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,net_income,300.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,operating_cash_flow,2462.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,inventories,2365.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,trade_receivables,2734.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2023,trade_payables,5449.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/5493006IH2N2WMIBB742/2023-12-31/ESEF/FR/0/valeo-2023-12-31-fr.json
+Valeo,2024,revenue,21492.0,ifrs-full:Revenue,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,cost_of_sales,17411.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,operating_income,618.0,valeo:ResultatOperationnelYComprisLaQuotePartDansLesResultatsDesSocietesMisesEnEquivalence,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,net_income,234.0,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,operating_cash_flow,2687.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,inventories,2110.0,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,trade_receivables,2656.0,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2024,trade_payables,5382.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2024,https://filings.xbrl.org/5493006IH2N2WMIBB742/2024-12-31/ESEF/FR/0/valeo-2024-12-31-0-fr.json
+Valeo,2025,revenue,20903.0,ifrs-full:Revenue,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,cost_of_sales,16674.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,operating_income,789.0,valeo:ResultatOperationnelYComprisLaQuotePartDansLesResultatsDesSocietesMisesEnEquivalence,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,net_income,255.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,operating_cash_flow,2289.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,inventories,1862.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,trade_receivables,2956.0,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Valeo,2025,trade_payables,5098.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/5493006IH2N2WMIBB742/2025-12-31/ESEF/FR/0/valeo-2025-12-31-1-fr.json
+Danone,2020,revenue,23620.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,cost_of_sales,12267.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,operating_income,2798.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,net_income,2030.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,operating_cash_flow,2967.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,inventories,1840.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,trade_receivables,2608.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2020,trade_payables,3467.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,revenue,24281.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,cost_of_sales,12760.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,operating_income,2257.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,net_income,1992.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,operating_cash_flow,3474.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,inventories,1982.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,trade_receivables,2862.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2021,trade_payables,3998.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2021,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2021-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2021-12-31AR.json
+Danone,2022,revenue,27661.0,ifrs-full:Revenue,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,cost_of_sales,14922.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,operating_income,2143.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,net_income,1023.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,operating_cash_flow,2964.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,inventories,2619.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,trade_receivables,3272.0,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2022,trade_payables,4899.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2022,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2022-12-31/ESEF/FR/0/969500KMUQ2B6CBAF162-2022-12-31AR.json
+Danone,2023,revenue,27619.0,ifrs-full:Revenue,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,cost_of_sales,14535.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,operating_income,2042.0,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,net_income,953.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,operating_cash_flow,3442.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,inventories,2341.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,trade_receivables,2919.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2023,trade_payables,4779.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2023,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json
+Danone,2024,revenue,27376.0,ifrs-full:Revenue,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,cost_of_sales,13769.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,operating_income,3379.0,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,net_income,2100.0,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,operating_cash_flow,3831.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,inventories,2277.0,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,trade_receivables,2922.0,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Danone,2024,trade_payables,5147.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2024,https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json
+Renault,2020,revenue,43474.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,cost_of_sales,36257.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,operating_income,-1999.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,net_income,-8046.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,operating_cash_flow,5753.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,inventories,5640.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,trade_receivables,910.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2020,trade_payables,8277.0,ifrs-full:TradeAndOtherCurrentPayables,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,revenue,46213.0,ifrs-full:Revenue,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,cost_of_sales,37526.0,ifrs-full:CostOfSales,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,operating_income,1398.0,ifrs-full:ProfitLossFromOperatingActivities,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,net_income,967.0,ifrs-full:ProfitLoss,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,operating_cash_flow,2409.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,inventories,4792.0,ifrs-full:Inventories,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,trade_receivables,788.0,ifrs-full:CurrentTradeReceivables,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2021,trade_payables,7975.0,ifrs-full:TradeAndOtherCurrentPayables,FY2021,https://filings.xbrl.org/969500F7JLTX36OUI695/2021-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2021-12-31.json
+Renault,2022,revenue,46391.0,ifrs-full:Revenue,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2022,cost_of_sales,37145.0,ifrs-full:CostOfSales,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2022,operating_income,2216.0,ifrs-full:ProfitLossFromOperatingActivities,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2022,net_income,-700.0,ifrs-full:ProfitLoss,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2022,inventories,5213.0,ifrs-full:Inventories,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2022,trade_receivables,998.0,ifrs-full:CurrentTradeReceivables,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2022,trade_payables,8405.0,ifrs-full:TradeAndOtherCurrentPayables,FY2022,https://filings.xbrl.org/969500F7JLTX36OUI695/2022-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2022-12-31-fr.json
+Renault,2023,revenue,52376.0,ifrs-full:Revenue,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2023,cost_of_sales,41414.0,ifrs-full:CostOfSales,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2023,operating_income,2485.0,ifrs-full:ProfitLossFromOperatingActivities,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2023,net_income,2315.0,ifrs-full:ProfitLoss,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2023,inventories,4924.0,ifrs-full:Inventories,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2023,trade_receivables,825.0,ifrs-full:CurrentTradeReceivables,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2023,trade_payables,7965.0,ifrs-full:TradeAndOtherCurrentPayables,FY2023,https://filings.xbrl.org/969500F7JLTX36OUI695/2023-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2023-12-31AR.json
+Renault,2024,revenue,56232.0,ifrs-full:Revenue,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2024,cost_of_sales,44500.0,ifrs-full:CostOfSales,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2024,operating_income,2576.0,ifrs-full:ProfitLossFromOperatingActivities,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2024,net_income,891.0,ifrs-full:ProfitLoss,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2024,operating_cash_flow,7161.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2024,inventories,5468.0,ifrs-full:Inventories,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2024,trade_receivables,990.0,ifrs-full:CurrentTradeReceivables,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2024,trade_payables,9809.0,ifrs-full:TradeAndOtherCurrentPayables,FY2024,https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json
+Renault,2025,revenue,57922.0,ifrs-full:Revenue,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,cost_of_sales,46875.0,ifrs-full:CostOfSales,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,operating_income,-7867.0,ifrs-full:ProfitLossFromOperatingActivities,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,net_income,-10795.0,ifrs-full:ProfitLoss,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,operating_cash_flow,2339.0,ifrs-full:CashFlowsFromUsedInOperatingActivities,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,inventories,5622.0,ifrs-full:Inventories,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,trade_receivables,1471.0,ifrs-full:CurrentTradeReceivables,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json
+Renault,2025,trade_payables,10636.0,ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers,FY2025,https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json

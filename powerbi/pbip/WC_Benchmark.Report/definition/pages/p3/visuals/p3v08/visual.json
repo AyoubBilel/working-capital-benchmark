@@ -1,0 +1,176 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "p3v08",
+  "position": {
+    "x": 716,
+    "y": 198,
+    "z": 8000,
+    "height": 500,
+    "width": 540,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_company"
+                    }
+                  },
+                  "Property": "company"
+                }
+              },
+              "queryRef": "dim_company.company",
+              "nativeQueryRef": "company"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_company_year"
+                    }
+                  },
+                  "Property": "CCC (days)"
+                }
+              },
+              "queryRef": "fact_company_year.CCC (days)",
+              "nativeQueryRef": "CCC (days)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_company_year"
+                    }
+                  },
+                  "Property": "Sector Median CCC"
+                }
+              },
+              "queryRef": "fact_company_year.Sector Median CCC",
+              "nativeQueryRef": "Sector Median CCC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_company_year"
+                    }
+                  },
+                  "Property": "One Day of Sales (EUR m)"
+                }
+              },
+              "queryRef": "fact_company_year.One Day of Sales (EUR m)",
+              "nativeQueryRef": "One Day of Sales (EUR m)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_company_year"
+                    }
+                  },
+                  "Property": "One Day of Costs (EUR m)"
+                }
+              },
+              "queryRef": "fact_company_year.One Day of Costs (EUR m)",
+              "nativeQueryRef": "One Day of Costs (EUR m)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_company_year"
+                    }
+                  },
+                  "Property": "Cash Opportunity (EUR m)"
+                }
+              },
+              "queryRef": "fact_company_year.Cash Opportunity (EUR m)",
+              "nativeQueryRef": "Cash Opportunity (EUR m)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_company_year"
+                  }
+                },
+                "Property": "Cash Opportunity (EUR m)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What one day is worth (EUR m) and the total opportunity'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

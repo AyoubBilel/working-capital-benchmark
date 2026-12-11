@@ -1,0 +1,79 @@
+table data_lineage
+	lineageTag: e9de6e46-8e2e-40f1-b0e8-5b894102ce3c
+
+	measure 'XBRL Facts' = COUNTROWS(data_lineage)
+		formatString: #,0
+		lineageTag: 613fa93a-2620-47f7-8610-327dcd0c9e22
+
+	measure 'Reported Value (EUR m)' = SUM(data_lineage[value_meur])
+		formatString: #,0.0
+		lineageTag: fac63ccd-ba8e-4a92-a182-5417d693589f
+
+	column company
+		dataType: string
+		lineageTag: 281be541-c9f4-4663-871d-2092025c2745
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a8837b5-60e7-47e6-8fd8-b3edcdabe349
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+		annotation SummarizationSetBy = User
+
+	column field
+		dataType: string
+		lineageTag: 409d9af7-7842-47d4-8b8b-c6d67d529b17
+		summarizeBy: none
+		sourceColumn: field
+
+		annotation SummarizationSetBy = User
+
+	column value_meur
+		dataType: double
+		lineageTag: 7c0188fc-2db2-4cd1-b719-748c1bf7df5d
+		summarizeBy: none
+		sourceColumn: value_meur
+
+		annotation SummarizationSetBy = User
+
+	column xbrl_concept
+		dataType: string
+		lineageTag: 2bf9a484-92c0-40f0-a1b4-cc5e7188f313
+		summarizeBy: none
+		sourceColumn: xbrl_concept
+
+		annotation SummarizationSetBy = User
+
+	column annual_report
+		dataType: string
+		lineageTag: 201ab779-2d32-4606-a240-cb1fd80e4ff2
+		summarizeBy: none
+		sourceColumn: annual_report
+
+		annotation SummarizationSetBy = User
+
+	column source_url
+		dataType: string
+		lineageTag: aa2cd5e7-b572-4f82-afab-3bdfbfec36c3
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = User
+
+	partition data_lineage = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "data_lineage.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"company", type text}, {"fiscal_year", Int64.Type}, {"field", type text}, {"value_meur", type number}, {"xbrl_concept", type text}, {"annual_report", type text}, {"source_url", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

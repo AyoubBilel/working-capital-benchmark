@@ -1,0 +1,38 @@
+table dim_company
+	lineageTag: 317bbfe8-ebd6-4052-aa99-748d4cf1c823
+
+	column company
+		dataType: string
+		lineageTag: 862d4a7a-e274-4c30-977d-cf4a54419940
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column lei
+		dataType: string
+		lineageTag: edef1a28-dac8-4e94-b028-056f32549bc5
+		summarizeBy: none
+		sourceColumn: lei
+
+		annotation SummarizationSetBy = User
+
+	column sector
+		dataType: string
+		lineageTag: 2ec2018c-5963-4414-b067-0df577fb96b9
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = User
+
+	partition dim_company = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_company.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"company", type text}, {"lei", type text}, {"sector", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

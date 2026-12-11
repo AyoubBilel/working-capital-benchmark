@@ -1,0 +1,100 @@
+{
+  "companies": 10,
+  "company_years": 57,
+  "years": [
+    2020,
+    2025
+  ],
+  "xbrl_facts_used": 495,
+  "benchmark_year": 2024,
+  "ccc_days": {
+    "Danone": -37.1,
+    "Renault": -29.2,
+    "Valeo": -23.5,
+    "L'Oreal": -12.8,
+    "Stellantis": -10.8,
+    "Schneider Electric": 31.5,
+    "Saint-Gobain": 41.6,
+    "SEB": 71.7,
+    "Legrand": 75.5,
+    "Michelin": 97.3
+  },
+  "dso_days": {
+    "Danone": 39.0,
+    "L'Oreal": 47.0,
+    "Legrand": 44.4,
+    "Michelin": 48.3,
+    "Renault": 6.4,
+    "SEB": 50.4,
+    "Saint-Gobain": 38.8,
+    "Schneider Electric": 89.6,
+    "Stellantis": 12.8,
+    "Valeo": 45.1
+  },
+  "dio_days": {
+    "Danone": 60.4,
+    "L'Oreal": 150.5,
+    "Legrand": 115.3,
+    "Michelin": 107.0,
+    "Renault": 44.8,
+    "SEB": 80.5,
+    "Saint-Gobain": 76.2,
+    "Schneider Electric": 90.2,
+    "Stellantis": 55.8,
+    "Valeo": 44.2
+  },
+  "dpo_days": {
+    "Danone": 136.4,
+    "L'Oreal": 210.3,
+    "Legrand": 84.1,
+    "Michelin": 57.9,
+    "Renault": 80.5,
+    "SEB": 59.2,
+    "Saint-Gobain": 73.4,
+    "Schneider Electric": 148.3,
+    "Stellantis": 79.5,
+    "Valeo": 112.8
+  },
+  "operating_margin_pct": {
+    "Danone": 12.3,
+    "L'Oreal": 19.0,
+    "Legrand": 19.0,
+    "Michelin": 9.7,
+    "Renault": 4.6,
+    "SEB": 6.5,
+    "Saint-Gobain": 9.4,
+    "Schneider Electric": 16.9,
+    "Stellantis": 2.4,
+    "Valeo": 2.9
+  },
+  "cash_opportunity_meur": {
+    "Michelin": 5628.0,
+    "Schneider Electric": 4728.0,
+    "Stellantis": 2239.0,
+    "L'Oreal": 2155.0,
+    "SEB": 1656.0,
+    "Saint-Gobain": 988.0,
+    "Valeo": 951.0,
+    "Legrand": 287.0,
+    "Danone": 0.0,
+    "Renault": 0.0
+  },
+  "panel_cash_opportunity_meur": 18632,
+  "sector_median_ccc": {
+    "Automotive": -17.1,
+    "Building & electrical": 41.6,
+    "Consumer goods": -12.8
+  },
+  "ccc_change_2021_to_benchmark": {
+    "Danone": -22.5,
+    "L'Oreal": 67.4,
+    "Legrand": -9.4,
+    "Michelin": 10.2,
+    "Renault": -4.4,
+    "SEB": 18.0,
+    "Saint-Gobain": 2.8,
+    "Schneider Electric": -17.4,
+    "Stellantis": 33.1,
+    "Valeo": -5.9
+  }
+}

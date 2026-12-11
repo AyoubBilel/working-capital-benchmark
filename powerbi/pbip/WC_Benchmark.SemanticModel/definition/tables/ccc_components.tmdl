@@ -1,0 +1,59 @@
+table ccc_components
+	lineageTag: ed6fa5f0-332e-4005-94d9-e1a4e95502a5
+
+	measure 'Cycle Days' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(ccc_components[days]), ccc_components[fiscal_year] = y)
+		formatString: 0
+		lineageTag: 4b2c03d4-1067-4afc-b4e6-cd5e632b3d22
+
+	column company
+		dataType: string
+		lineageTag: 1575a365-56a2-421a-9c3e-4fbe04a6c20f
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column sector
+		dataType: string
+		lineageTag: 9fe849b4-3d24-47ef-8eff-7abec94faf05
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 35a59a47-f244-40bb-912b-75b61e72e94d
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+		annotation SummarizationSetBy = User
+
+	column component
+		dataType: string
+		lineageTag: 696f0938-9fa2-4bc6-be7c-260ffafdda14
+		summarizeBy: none
+		sourceColumn: component
+
+		annotation SummarizationSetBy = User
+
+	column days
+		dataType: double
+		lineageTag: 97b72606-33e5-4232-bc38-b4676f567c41
+		summarizeBy: none
+		sourceColumn: days
+
+		annotation SummarizationSetBy = User
+
+	partition ccc_components = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "ccc_components.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"company", type text}, {"sector", type text}, {"fiscal_year", Int64.Type}, {"component", type text}, {"days", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

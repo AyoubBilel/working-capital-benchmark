@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+~$*.pbix
+# raw ESEF filings (~320 MB): run_pipeline.py downloads them
+data/raw/
+# Power BI local cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

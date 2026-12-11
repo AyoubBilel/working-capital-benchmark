@@ -1,0 +1,96 @@
+table sector_benchmark
+	lineageTag: 445fbb81-4106-4d20-8411-d65b566c0a1d
+
+	column sector
+		dataType: string
+		lineageTag: 3906aef4-a2a6-4297-b7ea-23500b6c00e9
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: e5de0cd1-cc49-423b-a030-4221fb566af1
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+		annotation SummarizationSetBy = User
+
+	column dso
+		dataType: double
+		lineageTag: 3016639e-a522-4204-99d6-360795a01a85
+		summarizeBy: none
+		sourceColumn: dso
+
+		annotation SummarizationSetBy = User
+
+	column dio
+		dataType: double
+		lineageTag: c23cbcf5-f978-47e3-9569-ea5e2e072c72
+		summarizeBy: none
+		sourceColumn: dio
+
+		annotation SummarizationSetBy = User
+
+	column dpo
+		dataType: double
+		lineageTag: 14fa954c-4aff-4795-b185-aa543fabc370
+		summarizeBy: none
+		sourceColumn: dpo
+
+		annotation SummarizationSetBy = User
+
+	column ccc
+		dataType: double
+		lineageTag: 38035435-e268-4a08-8b19-fba6428676fd
+		summarizeBy: none
+		sourceColumn: ccc
+
+		annotation SummarizationSetBy = User
+
+	column gross_margin
+		dataType: double
+		lineageTag: 2445b6dc-9857-4532-bbb0-ca9d28bca713
+		summarizeBy: none
+		sourceColumn: gross_margin
+
+		annotation SummarizationSetBy = User
+
+	column operating_margin
+		dataType: double
+		lineageTag: ec6d1137-5770-4d3d-b34e-45dc36a0ac88
+		summarizeBy: none
+		sourceColumn: operating_margin
+
+		annotation SummarizationSetBy = User
+
+	column twc_pct_revenue
+		dataType: double
+		lineageTag: a4d53fec-8709-4d6a-8621-41cd7a864dc2
+		summarizeBy: none
+		sourceColumn: twc_pct_revenue
+
+		annotation SummarizationSetBy = User
+
+	column companies
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d3187b5-631b-46a2-b4dc-f2f9dbaf8c57
+		summarizeBy: none
+		sourceColumn: companies
+
+		annotation SummarizationSetBy = User
+
+	partition sector_benchmark = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "sector_benchmark.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"sector", type text}, {"fiscal_year", Int64.Type}, {"dso", type number}, {"dio", type number}, {"dpo", type number}, {"ccc", type number}, {"gross_margin", type number}, {"operating_margin", type number}, {"twc_pct_revenue", type number}, {"companies", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

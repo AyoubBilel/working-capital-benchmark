@@ -1,0 +1,27 @@
+relationship 14cab0ac-e3ff-4639-98de-78778fa36075
+	fromColumn: fact_company_year.company
+	toColumn: dim_company.company
+
+relationship a6abdabc-fefd-4dc6-9d41-6fb7a94b0260
+	fromColumn: fact_company_year.fiscal_year
+	toColumn: dim_year.fiscal_year
+
+relationship 18463412-be66-4824-92bd-1e7221134289
+	fromColumn: ccc_components.company
+	toColumn: dim_company.company
+
+relationship a9dc3484-c4f4-47a1-bcbc-3fac4c9312ca
+	fromColumn: ccc_components.fiscal_year
+	toColumn: dim_year.fiscal_year
+
+relationship d89b3441-1675-46ce-9961-49846009daa9
+	fromColumn: data_lineage.company
+	toColumn: dim_company.company
+
+relationship fd8a2575-6ab6-4b4e-8cd6-cfbf098db466
+	fromColumn: data_lineage.fiscal_year
+	toColumn: dim_year.fiscal_year
+
+relationship 8d6c65e1-1b05-495d-86ce-074774155397
+	fromColumn: sector_benchmark.fiscal_year
+	toColumn: dim_year.fiscal_year

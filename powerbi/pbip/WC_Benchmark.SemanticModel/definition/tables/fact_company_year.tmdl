@@ -1,0 +1,507 @@
+table fact_company_year
+	lineageTag: f31910ad-1403-4be1-987b-6e4592531dbc
+
+	measure 'Year Shown' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN "FY" & y
+		lineageTag: ebcec4ba-ce57-4901-8067-d77ccbac5c4d
+
+	measure 'Company Count' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(DISTINCTCOUNT(fact_company_year[company]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: 56525d0e-09ad-4704-8265-a7acc3b1b09f
+
+	measure 'Revenue (EUR bn)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[revenue]), fact_company_year[fiscal_year] = y) / 1000
+		formatString: #,0.0
+		lineageTag: beef0d12-5bcc-4df4-9f0e-7dc1f8586d26
+
+	measure 'DSO (days)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[dso]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: 09b9d141-8118-471f-8901-3eedbdfc25ad
+
+	measure 'DIO (days)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[dio]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: aa90da97-99b9-4125-b757-4bc20f4ff904
+
+	measure 'DPO (days)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[dpo]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: dccb044d-4422-4f6b-bab7-a7e77eef925d
+
+	measure 'CCC (days)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[ccc]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: b9678cee-edb3-4b57-9caa-e29aeee4b388
+
+	measure 'CCC Change vs Prior Year' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[ccc_change]), fact_company_year[fiscal_year] = y)
+		formatString: +0;-0;0
+		lineageTag: 8a75fc3d-a680-423f-8828-d118bcf1f08f
+
+	measure 'Sector Median CCC' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[ccc_sector_median]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: 5439aa03-f874-46d4-b4d5-82f9f46030eb
+
+	measure 'Median CCC' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(MEDIAN(fact_company_year[ccc]), fact_company_year[fiscal_year] = y)
+		formatString: 0
+		lineageTag: 6043dbdc-2d87-4f0a-8da6-f9511f58bda1
+
+	measure 'Gross Margin' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[gross_margin]), fact_company_year[fiscal_year] = y)
+		formatString: 0.0%
+		lineageTag: 461b73db-cbb3-4236-b967-c528d4ece46d
+
+	measure 'Operating Margin' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[operating_margin]), fact_company_year[fiscal_year] = y)
+		formatString: 0.0%
+		lineageTag: c7e92476-9af9-4310-9b09-560066af9ad7
+
+	measure 'Net Margin' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[net_margin]), fact_company_year[fiscal_year] = y)
+		formatString: 0.0%
+		lineageTag: c35f1288-4448-4fc5-a7ef-7a804248cd8d
+
+	measure 'Median Operating Margin' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(MEDIAN(fact_company_year[operating_margin]), fact_company_year[fiscal_year] = y)
+		formatString: 0.0%
+		lineageTag: ff99217f-fb60-4e09-b98a-912cc2158597
+
+	measure 'Trade WC % Revenue' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(AVERAGE(fact_company_year[twc_pct_revenue]), fact_company_year[fiscal_year] = y)
+		formatString: 0.0%
+		lineageTag: 7bc8b84a-84c2-47c1-8d01-bb52b0cc5c3a
+
+	measure 'Trade Working Capital (EUR m)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[trade_working_capital]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: 4e68d512-e8ce-4754-bdaa-f51adfb3ca76
+
+	measure 'One Day of Sales (EUR m)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[one_day_sales]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: ee2260c0-420e-4386-8f42-8ea63bba7c12
+
+	measure 'One Day of Costs (EUR m)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[one_day_costs]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: 5b09e0bf-4ad5-439b-a532-83a3d8d8b178
+
+	measure 'Cash Opportunity (EUR m)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[cash_opportunity]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: 99af6d16-d815-4a93-8c2f-1afb44d92839
+
+	measure 'Cash Opportunity (EUR bn)' = [Cash Opportunity (EUR m)] / 1000
+		formatString: #,0.0
+		lineageTag: 18da83ca-6798-48a6-b292-4b06ea8d1bd2
+
+	measure 'Collect Faster (DSO)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[cash_opportunity_dso]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: e7ee14ea-834e-45a5-b422-40770b181326
+
+	measure 'Hold Less Stock (DIO)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[cash_opportunity_dio]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: dce2928b-95d6-45fd-af14-c62304b23391
+
+	measure 'Pay Suppliers Later (DPO)' = VAR y = SELECTEDVALUE(dim_year[fiscal_year], 2024) RETURN CALCULATE(SUM(fact_company_year[cash_opportunity_dpo]), fact_company_year[fiscal_year] = y)
+		formatString: #,0
+		lineageTag: 11a8f4aa-41ff-43c7-b26c-9fdea5e259fd
+
+	measure 'CCC Trend' = AVERAGE(fact_company_year[ccc])
+		formatString: 0
+		lineageTag: c5d80f3c-dda2-4754-992a-f671f24b125e
+
+	measure 'DSO Trend' = AVERAGE(fact_company_year[dso])
+		formatString: 0
+		lineageTag: 03f883bc-f84e-40ef-9729-b3a592c3a7cb
+
+	measure 'DIO Trend' = AVERAGE(fact_company_year[dio])
+		formatString: 0
+		lineageTag: 4dbf8501-c1fb-444e-ac51-240c6acf4aaf
+
+	measure 'DPO Trend' = AVERAGE(fact_company_year[dpo])
+		formatString: 0
+		lineageTag: 7474930d-7401-4ee1-888d-c6f3d72791cd
+
+	measure 'Operating Margin Trend' = AVERAGE(fact_company_year[operating_margin])
+		formatString: 0.0%
+		lineageTag: f0fcf21b-8aab-4c03-a845-2e1833c227de
+
+	measure 'Trade WC % Revenue Trend' = AVERAGE(fact_company_year[twc_pct_revenue])
+		formatString: 0.0%
+		lineageTag: 64132d2e-441f-4997-8e0d-e444bc134440
+
+	column company
+		dataType: string
+		lineageTag: fe7d4e04-4863-49e9-9abd-dfe1e82bcf5d
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column sector
+		dataType: string
+		lineageTag: 331ecec4-1871-4b4b-9238-13948d325cfe
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: dce2deb5-21af-47b7-97a5-f2fd0e1665c3
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+		annotation SummarizationSetBy = User
+
+	column revenue
+		dataType: double
+		lineageTag: 5f7cf43e-228c-4a94-ba9d-1e6e57ca6c4a
+		summarizeBy: none
+		sourceColumn: revenue
+
+		annotation SummarizationSetBy = User
+
+	column operating_income
+		dataType: double
+		lineageTag: c4fc5622-9ea3-4715-85be-9b6f7f35020b
+		summarizeBy: none
+		sourceColumn: operating_income
+
+		annotation SummarizationSetBy = User
+
+	column net_income
+		dataType: double
+		lineageTag: 64fd963d-1450-47e7-9aa0-63647f50e8a0
+		summarizeBy: none
+		sourceColumn: net_income
+
+		annotation SummarizationSetBy = User
+
+	column operating_cash_flow
+		dataType: double
+		lineageTag: 648cfd8b-c211-4b7b-a26e-b837154cdcb9
+		summarizeBy: none
+		sourceColumn: operating_cash_flow
+
+		annotation SummarizationSetBy = User
+
+	column inventories
+		dataType: double
+		lineageTag: 0874ff17-9770-402c-9267-5c1dbbe35412
+		summarizeBy: none
+		sourceColumn: inventories
+
+		annotation SummarizationSetBy = User
+
+	column trade_receivables
+		dataType: double
+		lineageTag: 52580069-88ae-418d-9986-633b13d33253
+		summarizeBy: none
+		sourceColumn: trade_receivables
+
+		annotation SummarizationSetBy = User
+
+	column trade_payables
+		dataType: double
+		lineageTag: 23d32c0d-a139-415f-82b6-7dccb4efda15
+		summarizeBy: none
+		sourceColumn: trade_payables
+
+		annotation SummarizationSetBy = User
+
+	column cost_of_sales
+		dataType: double
+		lineageTag: ecdac522-5bbd-4611-940a-bad059e6b592
+		summarizeBy: none
+		sourceColumn: cost_of_sales
+
+		annotation SummarizationSetBy = User
+
+	column gross_profit
+		dataType: double
+		lineageTag: 9c74681c-6a1f-4cf2-a6fe-603742762da5
+		summarizeBy: none
+		sourceColumn: gross_profit
+
+		annotation SummarizationSetBy = User
+
+	column cost_base
+		dataType: double
+		lineageTag: 24f4c5e2-986d-4d90-b2f4-0145e57fa8b1
+		summarizeBy: none
+		sourceColumn: cost_base
+
+		annotation SummarizationSetBy = User
+
+	column cost_basis
+		dataType: string
+		lineageTag: 81796f9b-2350-42bc-b4b3-d10c070bc13c
+		summarizeBy: none
+		sourceColumn: cost_basis
+
+		annotation SummarizationSetBy = User
+
+	column dso
+		dataType: double
+		lineageTag: fe3afd5c-7a81-4f05-bad7-2169608d259d
+		summarizeBy: none
+		sourceColumn: dso
+
+		annotation SummarizationSetBy = User
+
+	column dio
+		dataType: double
+		lineageTag: e9f4659e-9810-4be7-a790-543222c1b1ea
+		summarizeBy: none
+		sourceColumn: dio
+
+		annotation SummarizationSetBy = User
+
+	column dpo
+		dataType: double
+		lineageTag: 2dfe7375-603d-46a5-b7a4-6c372a229269
+		summarizeBy: none
+		sourceColumn: dpo
+
+		annotation SummarizationSetBy = User
+
+	column ccc
+		dataType: double
+		lineageTag: 91be4948-07d3-46d4-b97c-53fd2d760905
+		summarizeBy: none
+		sourceColumn: ccc
+
+		annotation SummarizationSetBy = User
+
+	column trade_working_capital
+		dataType: double
+		lineageTag: c56c525d-75f2-45f9-8d4c-c71c19ad064b
+		summarizeBy: none
+		sourceColumn: trade_working_capital
+
+		annotation SummarizationSetBy = User
+
+	column twc_pct_revenue
+		dataType: double
+		lineageTag: 5e1861ed-9e34-45a3-8fcc-4b4eeaee7a69
+		summarizeBy: none
+		sourceColumn: twc_pct_revenue
+
+		annotation SummarizationSetBy = User
+
+	column gross_margin
+		dataType: double
+		lineageTag: 18f78a7d-4fe6-4125-b0a4-fdfea0e7b9e0
+		summarizeBy: none
+		sourceColumn: gross_margin
+
+		annotation SummarizationSetBy = User
+
+	column operating_margin
+		dataType: double
+		lineageTag: 49f6045e-00f1-4c14-a296-a19041159aa2
+		summarizeBy: none
+		sourceColumn: operating_margin
+
+		annotation SummarizationSetBy = User
+
+	column net_margin
+		dataType: double
+		lineageTag: e29fa0de-8b97-4169-86e1-67b2170ac88c
+		summarizeBy: none
+		sourceColumn: net_margin
+
+		annotation SummarizationSetBy = User
+
+	column ocf_margin
+		dataType: double
+		lineageTag: 0b8f8059-7b90-40b1-88cf-df012542d574
+		summarizeBy: none
+		sourceColumn: ocf_margin
+
+		annotation SummarizationSetBy = User
+
+	column cash_conversion
+		dataType: double
+		lineageTag: 9e40f655-1ff4-48ec-aa07-26d89139708b
+		summarizeBy: none
+		sourceColumn: cash_conversion
+
+		annotation SummarizationSetBy = User
+
+	column revenue_growth
+		dataType: double
+		lineageTag: cb104ad5-23c7-4535-ad33-b2da4d4609b0
+		summarizeBy: none
+		sourceColumn: revenue_growth
+
+		annotation SummarizationSetBy = User
+
+	column ccc_change
+		dataType: double
+		lineageTag: 4bc5a8b7-422f-4462-bd70-8e9f3bf3598d
+		summarizeBy: none
+		sourceColumn: ccc_change
+
+		annotation SummarizationSetBy = User
+
+	column one_day_sales
+		dataType: double
+		lineageTag: 6ef0d91e-d36d-423b-a036-31762fa280f7
+		summarizeBy: none
+		sourceColumn: one_day_sales
+
+		annotation SummarizationSetBy = User
+
+	column one_day_costs
+		dataType: double
+		lineageTag: b0870883-bb37-4440-a60f-0d6f2a585074
+		summarizeBy: none
+		sourceColumn: one_day_costs
+
+		annotation SummarizationSetBy = User
+
+	column dso_sector_median
+		dataType: double
+		lineageTag: 78d0c286-fd35-412f-9300-84e67f95eb49
+		summarizeBy: none
+		sourceColumn: dso_sector_median
+
+		annotation SummarizationSetBy = User
+
+	column dso_panel_median
+		dataType: double
+		lineageTag: 43aaedbb-c38e-4294-bdac-26b8f22ae8d7
+		summarizeBy: none
+		sourceColumn: dso_panel_median
+
+		annotation SummarizationSetBy = User
+
+	column dio_sector_median
+		dataType: double
+		lineageTag: 83b032c6-4308-4ddf-9397-7af72efe9d94
+		summarizeBy: none
+		sourceColumn: dio_sector_median
+
+		annotation SummarizationSetBy = User
+
+	column dio_panel_median
+		dataType: double
+		lineageTag: 19dd5946-fe74-424c-9a47-6bdef964b2a0
+		summarizeBy: none
+		sourceColumn: dio_panel_median
+
+		annotation SummarizationSetBy = User
+
+	column dpo_sector_median
+		dataType: double
+		lineageTag: 951d60de-175e-4611-8473-4b8dbd84634f
+		summarizeBy: none
+		sourceColumn: dpo_sector_median
+
+		annotation SummarizationSetBy = User
+
+	column dpo_panel_median
+		dataType: double
+		lineageTag: 076c2493-6013-405b-bc1c-d183f6ee929c
+		summarizeBy: none
+		sourceColumn: dpo_panel_median
+
+		annotation SummarizationSetBy = User
+
+	column ccc_sector_median
+		dataType: double
+		lineageTag: 984e5e8c-3d1c-4b08-8013-04651845c5c8
+		summarizeBy: none
+		sourceColumn: ccc_sector_median
+
+		annotation SummarizationSetBy = User
+
+	column ccc_panel_median
+		dataType: double
+		lineageTag: 99621870-3153-4fa8-a4d0-64e454d7cff0
+		summarizeBy: none
+		sourceColumn: ccc_panel_median
+
+		annotation SummarizationSetBy = User
+
+	column operating_margin_sector_median
+		dataType: double
+		lineageTag: c469c663-3940-4706-8706-dabbc8008e7c
+		summarizeBy: none
+		sourceColumn: operating_margin_sector_median
+
+		annotation SummarizationSetBy = User
+
+	column operating_margin_panel_median
+		dataType: double
+		lineageTag: 856e1c53-26f9-4074-b604-47c161433d64
+		summarizeBy: none
+		sourceColumn: operating_margin_panel_median
+
+		annotation SummarizationSetBy = User
+
+	column ccc_sector_best
+		dataType: double
+		lineageTag: 8e5c0625-01de-4e39-b4fd-98c96a7d1f90
+		summarizeBy: none
+		sourceColumn: ccc_sector_best
+
+		annotation SummarizationSetBy = User
+
+	column ccc_rank_in_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 6df92e77-6882-4776-9bd4-5be0d98be882
+		summarizeBy: none
+		sourceColumn: ccc_rank_in_year
+
+		annotation SummarizationSetBy = User
+
+	column cash_opportunity_dso
+		dataType: double
+		lineageTag: eec8d8d1-258d-46e5-a9c3-5a4930f10def
+		summarizeBy: none
+		sourceColumn: cash_opportunity_dso
+
+		annotation SummarizationSetBy = User
+
+	column cash_opportunity_dio
+		dataType: double
+		lineageTag: 975f07e3-184b-4c3f-8654-a3bb8d1c94ce
+		summarizeBy: none
+		sourceColumn: cash_opportunity_dio
+
+		annotation SummarizationSetBy = User
+
+	column cash_opportunity_dpo
+		dataType: double
+		lineageTag: 5be47be2-41eb-4e9e-81c2-385f4284fedd
+		summarizeBy: none
+		sourceColumn: cash_opportunity_dpo
+
+		annotation SummarizationSetBy = User
+
+	column cash_opportunity
+		dataType: double
+		lineageTag: eb7ba340-5bdf-4b6a-a9ec-7dd6f64cc52a
+		summarizeBy: none
+		sourceColumn: cash_opportunity
+
+		annotation SummarizationSetBy = User
+
+	column is_latest_year
+		dataType: boolean
+		lineageTag: 32be3df2-2465-4151-ae41-1e6659cfb8f4
+		summarizeBy: none
+		sourceColumn: is_latest_year
+
+		annotation SummarizationSetBy = User
+
+	column year_label
+		dataType: string
+		lineageTag: b1c207a1-fae2-4103-b658-a0bf874a8b63
+		summarizeBy: none
+		sourceColumn: year_label
+
+		annotation SummarizationSetBy = User
+
+	partition fact_company_year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_company_year.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"company", type text}, {"sector", type text}, {"fiscal_year", Int64.Type}, {"revenue", type number}, {"operating_income", type number}, {"net_income", type number}, {"operating_cash_flow", type number}, {"inventories", type number}, {"trade_receivables", type number}, {"trade_payables", type number}, {"cost_of_sales", type number}, {"gross_profit", type number}, {"cost_base", type number}, {"cost_basis", type text}, {"dso", type number}, {"dio", type number}, {"dpo", type number}, {"ccc", type number}, {"trade_working_capital", type number}, {"twc_pct_revenue", type number}, {"gross_margin", type number}, {"operating_margin", type number}, {"net_margin", type number}, {"ocf_margin", type number}, {"cash_conversion", type number}, {"revenue_growth", type number}, {"ccc_change", type number}, {"one_day_sales", type number}, {"one_day_costs", type number}, {"dso_sector_median", type number}, {"dso_panel_median", type number}, {"dio_sector_median", type number}, {"dio_panel_median", type number}, {"dpo_sector_median", type number}, {"dpo_panel_median", type number}, {"ccc_sector_median", type number}, {"ccc_panel_median", type number}, {"operating_margin_sector_median", type number}, {"operating_margin_panel_median", type number}, {"ccc_sector_best", type number}, {"ccc_rank_in_year", Int64.Type}, {"cash_opportunity_dso", type number}, {"cash_opportunity_dio", type number}, {"cash_opportunity_dpo", type number}, {"cash_opportunity", type number}, {"is_latest_year", type logical}, {"year_label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
